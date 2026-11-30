@@ -1,0 +1,228 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd" version="3.0.2" name="org.carpooling.platform.service.impl.TripServiceTest" time="0.842" tests="36" errors="0" skipped="0" failures="0" flakes="0">
+  <properties>
+    <property name="java.specification.version" value="17"/>
+    <property name="sun.jnu.encoding" value="UTF-8"/>
+    <property name="java.class.path" value="/home/glosas/Projects/CarpoolingPlatform/target/test-classes:/home/glosas/Projects/CarpoolingPlatform/target/classes:/home/glosas/.m2/repository/org/springframework/boot/spring-boot-starter-data-jpa/4.1.2/spring-boot-starter-data-jpa-4.1.2.jar:/home/glosas/.m2/repository/org/springframework/boot/spring-boot-starter/4.1.2/spring-boot-starter-4.1.2.jar:/home/glosas/.m2/repository/org/springframework/boot/spring-boot-starter-logging/4.1.2/spring-boot-starter-logging-4.1.2.jar:/home/glosas/.m2/repository/ch/qos/logback/logback-classic/1.5.38/logback-classic-1.5.38.jar:/home/glosas/.m2/repository/ch/qos/logback/logback-core/1.5.38/logback-core-1.5.38.jar:/home/glosas/.m2/repository/org/apache/logging/log4j/log4j-to-slf4j/2.25.5/log4j-to-slf4j-2.25.5.jar:/home/glosas/.m2/repository/org/apache/logging/log4j/log4j-api/2.25.5/log4j-api-2.25.5.jar:/home/glosas/.m2/repository/org/slf4j/jul-to-slf4j/2.0.20/jul-to-slf4j-2.0.20.jar:/home/glosas/.m2/repository/org/springframework/boot/spring-boot-autoconfigure/4.1.2/spring-boot-autoconfigure-4.1.2.jar:/home/glosas/.m2/repository/jakarta/annotation/jakarta.annotation-api/3.0.0/jakarta.annotation-api-3.0.0.jar:/home/glosas/.m2/repository/org/yaml/snakeyaml/2.6/snakeyaml-2.6.jar:/home/glosas/.m2/repository/org/springframework/boot/spring-boot-starter-jdbc/4.1.2/spring-boot-starter-jdbc-4.1.2.jar:/home/glosas/.m2/repository/com/zaxxer/HikariCP/7.0.2/HikariCP-7.0.2.jar:/home/glosas/.m2/repository/org/springframework/boot/spring-boot-data-jpa/4.1.2/spring-boot-data-jpa-4.1.2.jar:/home/glosas/.m2/repository/org/springframework/boot/spring-boot-data-commons/4.1.2/spring-boot-data-commons-4.1.2.jar:/home/glosas/.m2/repository/org/springframework/boot/spring-boot-persistence/4.1.2/spring-boot-persistence-4.1.2.jar:/home/glosas/.m2/repository/org/springframework/data/spring-data-commons/4.1.2/spring-data-commons-4.1.2.jar:/home/glosas/.m2/repository/org/springframework/boot/spring-boot-hibernate/4.1.2/spring-boot-hibernate-4.1.2.jar:/home/glosas/.m2/repository/org/springframework/boot/spring-boot-jpa/4.1.2/spring-boot-jpa-4.1.2.jar:/home/glosas/.m2/repository/jakarta/persistence/jakarta.persistence-api/3.2.0/jakarta.persistence-api-3.2.0.jar:/home/glosas/.m2/repository/org/hibernate/orm/hibernate-core/7.4.13.Final/hibernate-core-7.4.13.Final.jar:/home/glosas/.m2/repository/jakarta/transaction/jakarta.transaction-api/2.0.1/jakarta.transaction-api-2.0.1.jar:/home/glosas/.m2/repository/org/hibernate/models/hibernate-models/1.1.2/hibernate-models-1.1.2.jar:/home/glosas/.m2/repository/org/glassfish/jaxb/jaxb-runtime/4.0.9/jaxb-runtime-4.0.9.jar:/home/glosas/.m2/repository/org/glassfish/jaxb/jaxb-core/4.0.9/jaxb-core-4.0.9.jar:/home/glosas/.m2/repository/org/eclipse/angus/angus-activation/2.0.3/angus-activation-2.0.3.jar:/home/glosas/.m2/repository/org/glassfish/jaxb/txw2/4.0.9/txw2-4.0.9.jar:/home/glosas/.m2/repository/com/sun/istack/istack-commons-runtime/4.1.2/istack-commons-runtime-4.1.2.jar:/home/glosas/.m2/repository/jakarta/inject/jakarta.inject-api/2.0.1/jakarta.inject-api-2.0.1.jar:/home/glosas/.m2/repository/org/springframework/spring-orm/7.0.10/spring-orm-7.0.10.jar:/home/glosas/.m2/repository/org/springframework/data/spring-data-jpa/4.1.2/spring-data-jpa-4.1.2.jar:/home/glosas/.m2/repository/org/springframework/spring-context/7.0.10/spring-context-7.0.10.jar:/home/glosas/.m2/repository/org/springframework/spring-aop/7.0.10/spring-aop-7.0.10.jar:/home/glosas/.m2/repository/org/springframework/spring-tx/7.0.10/spring-tx-7.0.10.jar:/home/glosas/.m2/repository/org/springframework/spring-beans/7.0.10/spring-beans-7.0.10.jar:/home/glosas/.m2/repository/org/antlr/antlr4-runtime/4.13.2/antlr4-runtime-4.13.2.jar:/home/glosas/.m2/repository/org/springframework/spring-aspects/7.0.10/spring-aspects-7.0.10.jar:/home/glosas/.m2/repository/org/aspectj/aspectjweaver/1.9.25.1/aspectjweaver-1.9.25.1.jar:/home/glosas/.m2/repository/org/springframework/boot/spring-boot-jdbc/4.1.2/spring-boot-jdbc-4.1.2.jar:/home/glosas/.m2/repository/org/springframework/boot/spring-boot/4.1.2/spring-boot-4.1.2.jar:/home/glosas/.m2/repository/org/springframework/boot/spring-boot-sql/4.1.2/spring-boot-sql-4.1.2.jar:/home/glosas/.m2/repository/org/springframework/boot/spring-boot-transaction/4.1.2/spring-boot-transaction-4.1.2.jar:/home/glosas/.m2/repository/org/springframework/spring-jdbc/7.0.10/spring-jdbc-7.0.10.jar:/home/glosas/.m2/repository/org/springframework/boot/spring-boot-starter-validation/4.1.2/spring-boot-starter-validation-4.1.2.jar:/home/glosas/.m2/repository/org/springframework/boot/spring-boot-validation/4.1.2/spring-boot-validation-4.1.2.jar:/home/glosas/.m2/repository/org/apache/tomcat/embed/tomcat-embed-el/11.0.27/tomcat-embed-el-11.0.27.jar:/home/glosas/.m2/repository/org/hibernate/validator/hibernate-validator/9.1.5.Final/hibernate-validator-9.1.5.Final.jar:/home/glosas/.m2/repository/jakarta/validation/jakarta.validation-api/3.1.1/jakarta.validation-api-3.1.1.jar:/home/glosas/.m2/repository/org/jboss/logging/jboss-logging/3.6.3.Final/jboss-logging-3.6.3.Final.jar:/home/glosas/.m2/repository/com/fasterxml/classmate/1.7.3/classmate-1.7.3.jar:/home/glosas/.m2/repository/org/springframework/boot/spring-boot-starter-webmvc/4.1.2/spring-boot-starter-webmvc-4.1.2.jar:/home/glosas/.m2/repository/org/springframework/boot/spring-boot-starter-jackson/4.1.2/spring-boot-starter-jackson-4.1.2.jar:/home/glosas/.m2/repository/org/springframework/boot/spring-boot-jackson/4.1.2/spring-boot-jackson-4.1.2.jar:/home/glosas/.m2/repository/tools/jackson/core/jackson-databind/3.1.7/jackson-databind-3.1.7.jar:/home/glosas/.m2/repository/com/fasterxml/jackson/core/jackson-annotations/2.21/jackson-annotations-2.21.jar:/home/glosas/.m2/repository/tools/jackson/core/jackson-core/3.1.7/jackson-core-3.1.7.jar:/home/glosas/.m2/repository/org/springframework/boot/spring-boot-http-converter/4.1.2/spring-boot-http-converter-4.1.2.jar:/home/glosas/.m2/repository/org/springframework/spring-web/7.0.10/spring-web-7.0.10.jar:/home/glosas/.m2/repository/io/micrometer/micrometer-observation/1.17.2/micrometer-observation-1.17.2.jar:/home/glosas/.m2/repository/io/micrometer/micrometer-commons/1.17.2/micrometer-commons-1.17.2.jar:/home/glosas/.m2/repository/org/springframework/boot/spring-boot-webmvc/4.1.2/spring-boot-webmvc-4.1.2.jar:/home/glosas/.m2/repository/org/springframework/boot/spring-boot-servlet/4.1.2/spring-boot-servlet-4.1.2.jar:/home/glosas/.m2/repository/org/springframework/spring-webmvc/7.0.10/spring-webmvc-7.0.10.jar:/home/glosas/.m2/repository/org/springframework/spring-expression/7.0.10/spring-expression-7.0.10.jar:/home/glosas/.m2/repository/org/postgresql/postgresql/42.7.14/postgresql-42.7.14.jar:/home/glosas/.m2/repository/org/checkerframework/checker-qual/3.55.1/checker-qual-3.55.1.jar:/home/glosas/.m2/repository/org/projectlombok/lombok/1.18.30/lombok-1.18.30.jar:/home/glosas/.m2/repository/org/mapstruct/mapstruct/1.6.3/mapstruct-1.6.3.jar:/home/glosas/.m2/repository/org/springframework/boot/spring-boot-starter-tomcat/4.1.2/spring-boot-starter-tomcat-4.1.2.jar:/home/glosas/.m2/repository/org/springframework/boot/spring-boot-starter-tomcat-runtime/4.1.2/spring-boot-starter-tomcat-runtime-4.1.2.jar:/home/glosas/.m2/repository/org/springframework/boot/spring-boot-web-server/4.1.2/spring-boot-web-server-4.1.2.jar:/home/glosas/.m2/repository/org/apache/tomcat/embed/tomcat-embed-core/11.0.27/tomcat-embed-core-11.0.27.jar:/home/glosas/.m2/repository/org/apache/tomcat/embed/tomcat-embed-websocket/11.0.27/tomcat-embed-websocket-11.0.27.jar:/home/glosas/.m2/repository/org/springframework/boot/spring-boot-tomcat/4.1.2/spring-boot-tomcat-4.1.2.jar:/home/glosas/.m2/repository/org/springframework/boot/spring-boot-starter-data-jpa-test/4.1.2/spring-boot-starter-data-jpa-test-4.1.2.jar:/home/glosas/.m2/repository/org/springframework/boot/spring-boot-starter-jdbc-test/4.1.2/spring-boot-starter-jdbc-test-4.1.2.jar:/home/glosas/.m2/repository/org/springframework/boot/spring-boot-jdbc-test/4.1.2/spring-boot-jdbc-test-4.1.2.jar:/home/glosas/.m2/repository/org/springframework/boot/spring-boot-data-jpa-test/4.1.2/spring-boot-data-jpa-test-4.1.2.jar:/home/glosas/.m2/repository/org/springframework/boot/spring-boot-jpa-test/4.1.2/spring-boot-jpa-test-4.1.2.jar:/home/glosas/.m2/repository/org/springframework/boot/spring-boot-starter-validation-test/4.1.2/spring-boot-starter-validation-test-4.1.2.jar:/home/glosas/.m2/repository/org/springframework/boot/spring-boot-starter-webmvc-test/4.1.2/spring-boot-starter-webmvc-test-4.1.2.jar:/home/glosas/.m2/repository/org/springframework/boot/spring-boot-starter-jackson-test/4.1.2/spring-boot-starter-jackson-test-4.1.2.jar:/home/glosas/.m2/repository/org/springframework/boot/spring-boot-webmvc-test/4.1.2/spring-boot-webmvc-test-4.1.2.jar:/home/glosas/.m2/repository/org/springframework/boot/spring-boot-resttestclient/4.1.2/spring-boot-resttestclient-4.1.2.jar:/home/glosas/.m2/repository/org/springframework/boot/spring-boot-starter-test/4.1.2/spring-boot-starter-test-4.1.2.jar:/home/glosas/.m2/repository/org/springframework/boot/spring-boot-test/4.1.2/spring-boot-test-4.1.2.jar:/home/glosas/.m2/repository/org/springframework/boot/spring-boot-test-autoconfigure/4.1.2/spring-boot-test-autoconfigure-4.1.2.jar:/home/glosas/.m2/repository/com/jayway/jsonpath/json-path/2.10.0/json-path-2.10.0.jar:/home/glosas/.m2/repository/org/slf4j/slf4j-api/2.0.20/slf4j-api-2.0.20.jar:/home/glosas/.m2/repository/jakarta/xml/bind/jakarta.xml.bind-api/4.0.5/jakarta.xml.bind-api-4.0.5.jar:/home/glosas/.m2/repository/jakarta/activation/jakarta.activation-api/2.1.4/jakarta.activation-api-2.1.4.jar:/home/glosas/.m2/repository/net/minidev/json-smart/2.6.0/json-smart-2.6.0.jar:/home/glosas/.m2/repository/net/minidev/accessors-smart/2.6.0/accessors-smart-2.6.0.jar:/home/glosas/.m2/repository/org/ow2/asm/asm/9.7.1/asm-9.7.1.jar:/home/glosas/.m2/repository/org/assertj/assertj-core/3.27.7/assertj-core-3.27.7.jar:/home/glosas/.m2/repository/net/bytebuddy/byte-buddy/1.18.15/byte-buddy-1.18.15.jar:/home/glosas/.m2/repository/org/awaitility/awaitility/4.3.0/awaitility-4.3.0.jar:/home/glosas/.m2/repository/org/hamcrest/hamcrest/3.0/hamcrest-3.0.jar:/home/glosas/.m2/repository/org/junit/jupiter/junit-jupiter/6.0.3/junit-jupiter-6.0.3.jar:/home/glosas/.m2/repository/org/junit/jupiter/junit-jupiter-api/6.0.3/junit-jupiter-api-6.0.3.jar:/home/glosas/.m2/repository/org/opentest4j/opentest4j/1.3.0/opentest4j-1.3.0.jar:/home/glosas/.m2/repository/org/junit/platform/junit-platform-commons/6.0.3/junit-platform-commons-6.0.3.jar:/home/glosas/.m2/repository/org/apiguardian/apiguardian-api/1.1.2/apiguardian-api-1.1.2.jar:/home/glosas/.m2/repository/org/junit/jupiter/junit-jupiter-params/6.0.3/junit-jupiter-params-6.0.3.jar:/home/glosas/.m2/repository/org/junit/jupiter/junit-jupiter-engine/6.0.3/junit-jupiter-engine-6.0.3.jar:/home/glosas/.m2/repository/org/junit/platform/junit-platform-engine/6.0.3/junit-platform-engine-6.0.3.jar:/home/glosas/.m2/repository/org/mockito/mockito-core/5.23.0/mockito-core-5.23.0.jar:/home/glosas/.m2/repository/net/bytebuddy/byte-buddy-agent/1.18.15/byte-buddy-agent-1.18.15.jar:/home/glosas/.m2/repository/org/objenesis/objenesis/3.3/objenesis-3.3.jar:/home/glosas/.m2/repository/org/mockito/mockito-junit-jupiter/5.23.0/mockito-junit-jupiter-5.23.0.jar:/home/glosas/.m2/repository/org/skyscreamer/jsonassert/1.5.3/jsonassert-1.5.3.jar:/home/glosas/.m2/repository/com/vaadin/external/google/android-json/0.0.20131108.vaadin1/android-json-0.0.20131108.vaadin1.jar:/home/glosas/.m2/repository/org/springframework/spring-core/7.0.10/spring-core-7.0.10.jar:/home/glosas/.m2/repository/commons-logging/commons-logging/1.3.6/commons-logging-1.3.6.jar:/home/glosas/.m2/repository/org/jspecify/jspecify/1.0.1/jspecify-1.0.1.jar:/home/glosas/.m2/repository/org/springframework/spring-test/7.0.10/spring-test-7.0.10.jar:/home/glosas/.m2/repository/org/xmlunit/xmlunit-core/2.11.0/xmlunit-core-2.11.0.jar:"/>
+    <property name="java.vm.vendor" value="Ubuntu"/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="java.vendor.url" value="https://ubuntu.com/"/>
+    <property name="user.timezone" value="Africa/Casablanca"/>
+    <property name="os.name" value="Linux"/>
+    <property name="java.vm.specification.version" value="17"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="user.country" value="US"/>
+    <property name="sun.boot.library.path" value="/usr/lib/jvm/java-17-openjdk-amd64/lib"/>
+    <property name="sun.java.command" value="/home/glosas/Projects/CarpoolingPlatform/target/surefire/surefirebooter-20261126143907598_3.jar /home/glosas/Projects/CarpoolingPlatform/target/surefire 2026-11-26T14-39-07_471-jvmRun1 surefire-20261126143907598_1tmp surefire_0-20261126143907598_2tmp"/>
+    <property name="jdk.debug" value="release"/>
+    <property name="surefire.test.class.path" value="/home/glosas/Projects/CarpoolingPlatform/target/test-classes:/home/glosas/Projects/CarpoolingPlatform/target/classes:/home/glosas/.m2/repository/org/springframework/boot/spring-boot-starter-data-jpa/4.1.2/spring-boot-starter-data-jpa-4.1.2.jar:/home/glosas/.m2/repository/org/springframework/boot/spring-boot-starter/4.1.2/spring-boot-starter-4.1.2.jar:/home/glosas/.m2/repository/org/springframework/boot/spring-boot-starter-logging/4.1.2/spring-boot-starter-logging-4.1.2.jar:/home/glosas/.m2/repository/ch/qos/logback/logback-classic/1.5.38/logback-classic-1.5.38.jar:/home/glosas/.m2/repository/ch/qos/logback/logback-core/1.5.38/logback-core-1.5.38.jar:/home/glosas/.m2/repository/org/apache/logging/log4j/log4j-to-slf4j/2.25.5/log4j-to-slf4j-2.25.5.jar:/home/glosas/.m2/repository/org/apache/logging/log4j/log4j-api/2.25.5/log4j-api-2.25.5.jar:/home/glosas/.m2/repository/org/slf4j/jul-to-slf4j/2.0.20/jul-to-slf4j-2.0.20.jar:/home/glosas/.m2/repository/org/springframework/boot/spring-boot-autoconfigure/4.1.2/spring-boot-autoconfigure-4.1.2.jar:/home/glosas/.m2/repository/jakarta/annotation/jakarta.annotation-api/3.0.0/jakarta.annotation-api-3.0.0.jar:/home/glosas/.m2/repository/org/yaml/snakeyaml/2.6/snakeyaml-2.6.jar:/home/glosas/.m2/repository/org/springframework/boot/spring-boot-starter-jdbc/4.1.2/spring-boot-starter-jdbc-4.1.2.jar:/home/glosas/.m2/repository/com/zaxxer/HikariCP/7.0.2/HikariCP-7.0.2.jar:/home/glosas/.m2/repository/org/springframework/boot/spring-boot-data-jpa/4.1.2/spring-boot-data-jpa-4.1.2.jar:/home/glosas/.m2/repository/org/springframework/boot/spring-boot-data-commons/4.1.2/spring-boot-data-commons-4.1.2.jar:/home/glosas/.m2/repository/org/springframework/boot/spring-boot-persistence/4.1.2/spring-boot-persistence-4.1.2.jar:/home/glosas/.m2/repository/org/springframework/data/spring-data-commons/4.1.2/spring-data-commons-4.1.2.jar:/home/glosas/.m2/repository/org/springframework/boot/spring-boot-hibernate/4.1.2/spring-boot-hibernate-4.1.2.jar:/home/glosas/.m2/repository/org/springframework/boot/spring-boot-jpa/4.1.2/spring-boot-jpa-4.1.2.jar:/home/glosas/.m2/repository/jakarta/persistence/jakarta.persistence-api/3.2.0/jakarta.persistence-api-3.2.0.jar:/home/glosas/.m2/repository/org/hibernate/orm/hibernate-core/7.4.13.Final/hibernate-core-7.4.13.Final.jar:/home/glosas/.m2/repository/jakarta/transaction/jakarta.transaction-api/2.0.1/jakarta.transaction-api-2.0.1.jar:/home/glosas/.m2/repository/org/hibernate/models/hibernate-models/1.1.2/hibernate-models-1.1.2.jar:/home/glosas/.m2/repository/org/glassfish/jaxb/jaxb-runtime/4.0.9/jaxb-runtime-4.0.9.jar:/home/glosas/.m2/repository/org/glassfish/jaxb/jaxb-core/4.0.9/jaxb-core-4.0.9.jar:/home/glosas/.m2/repository/org/eclipse/angus/angus-activation/2.0.3/angus-activation-2.0.3.jar:/home/glosas/.m2/repository/org/glassfish/jaxb/txw2/4.0.9/txw2-4.0.9.jar:/home/glosas/.m2/repository/com/sun/istack/istack-commons-runtime/4.1.2/istack-commons-runtime-4.1.2.jar:/home/glosas/.m2/repository/jakarta/inject/jakarta.inject-api/2.0.1/jakarta.inject-api-2.0.1.jar:/home/glosas/.m2/repository/org/springframework/spring-orm/7.0.10/spring-orm-7.0.10.jar:/home/glosas/.m2/repository/org/springframework/data/spring-data-jpa/4.1.2/spring-data-jpa-4.1.2.jar:/home/glosas/.m2/repository/org/springframework/spring-context/7.0.10/spring-context-7.0.10.jar:/home/glosas/.m2/repository/org/springframework/spring-aop/7.0.10/spring-aop-7.0.10.jar:/home/glosas/.m2/repository/org/springframework/spring-tx/7.0.10/spring-tx-7.0.10.jar:/home/glosas/.m2/repository/org/springframework/spring-beans/7.0.10/spring-beans-7.0.10.jar:/home/glosas/.m2/repository/org/antlr/antlr4-runtime/4.13.2/antlr4-runtime-4.13.2.jar:/home/glosas/.m2/repository/org/springframework/spring-aspects/7.0.10/spring-aspects-7.0.10.jar:/home/glosas/.m2/repository/org/aspectj/aspectjweaver/1.9.25.1/aspectjweaver-1.9.25.1.jar:/home/glosas/.m2/repository/org/springframework/boot/spring-boot-jdbc/4.1.2/spring-boot-jdbc-4.1.2.jar:/home/glosas/.m2/repository/org/springframework/boot/spring-boot/4.1.2/spring-boot-4.1.2.jar:/home/glosas/.m2/repository/org/springframework/boot/spring-boot-sql/4.1.2/spring-boot-sql-4.1.2.jar:/home/glosas/.m2/repository/org/springframework/boot/spring-boot-transaction/4.1.2/spring-boot-transaction-4.1.2.jar:/home/glosas/.m2/repository/org/springframework/spring-jdbc/7.0.10/spring-jdbc-7.0.10.jar:/home/glosas/.m2/repository/org/springframework/boot/spring-boot-starter-validation/4.1.2/spring-boot-starter-validation-4.1.2.jar:/home/glosas/.m2/repository/org/springframework/boot/spring-boot-validation/4.1.2/spring-boot-validation-4.1.2.jar:/home/glosas/.m2/repository/org/apache/tomcat/embed/tomcat-embed-el/11.0.27/tomcat-embed-el-11.0.27.jar:/home/glosas/.m2/repository/org/hibernate/validator/hibernate-validator/9.1.5.Final/hibernate-validator-9.1.5.Final.jar:/home/glosas/.m2/repository/jakarta/validation/jakarta.validation-api/3.1.1/jakarta.validation-api-3.1.1.jar:/home/glosas/.m2/repository/org/jboss/logging/jboss-logging/3.6.3.Final/jboss-logging-3.6.3.Final.jar:/home/glosas/.m2/repository/com/fasterxml/classmate/1.7.3/classmate-1.7.3.jar:/home/glosas/.m2/repository/org/springframework/boot/spring-boot-starter-webmvc/4.1.2/spring-boot-starter-webmvc-4.1.2.jar:/home/glosas/.m2/repository/org/springframework/boot/spring-boot-starter-jackson/4.1.2/spring-boot-starter-jackson-4.1.2.jar:/home/glosas/.m2/repository/org/springframework/boot/spring-boot-jackson/4.1.2/spring-boot-jackson-4.1.2.jar:/home/glosas/.m2/repository/tools/jackson/core/jackson-databind/3.1.7/jackson-databind-3.1.7.jar:/home/glosas/.m2/repository/com/fasterxml/jackson/core/jackson-annotations/2.21/jackson-annotations-2.21.jar:/home/glosas/.m2/repository/tools/jackson/core/jackson-core/3.1.7/jackson-core-3.1.7.jar:/home/glosas/.m2/repository/org/springframework/boot/spring-boot-http-converter/4.1.2/spring-boot-http-converter-4.1.2.jar:/home/glosas/.m2/repository/org/springframework/spring-web/7.0.10/spring-web-7.0.10.jar:/home/glosas/.m2/repository/io/micrometer/micrometer-observation/1.17.2/micrometer-observation-1.17.2.jar:/home/glosas/.m2/repository/io/micrometer/micrometer-commons/1.17.2/micrometer-commons-1.17.2.jar:/home/glosas/.m2/repository/org/springframework/boot/spring-boot-webmvc/4.1.2/spring-boot-webmvc-4.1.2.jar:/home/glosas/.m2/repository/org/springframework/boot/spring-boot-servlet/4.1.2/spring-boot-servlet-4.1.2.jar:/home/glosas/.m2/repository/org/springframework/spring-webmvc/7.0.10/spring-webmvc-7.0.10.jar:/home/glosas/.m2/repository/org/springframework/spring-expression/7.0.10/spring-expression-7.0.10.jar:/home/glosas/.m2/repository/org/postgresql/postgresql/42.7.14/postgresql-42.7.14.jar:/home/glosas/.m2/repository/org/checkerframework/checker-qual/3.55.1/checker-qual-3.55.1.jar:/home/glosas/.m2/repository/org/projectlombok/lombok/1.18.30/lombok-1.18.30.jar:/home/glosas/.m2/repository/org/mapstruct/mapstruct/1.6.3/mapstruct-1.6.3.jar:/home/glosas/.m2/repository/org/springframework/boot/spring-boot-starter-tomcat/4.1.2/spring-boot-starter-tomcat-4.1.2.jar:/home/glosas/.m2/repository/org/springframework/boot/spring-boot-starter-tomcat-runtime/4.1.2/spring-boot-starter-tomcat-runtime-4.1.2.jar:/home/glosas/.m2/repository/org/springframework/boot/spring-boot-web-server/4.1.2/spring-boot-web-server-4.1.2.jar:/home/glosas/.m2/repository/org/apache/tomcat/embed/tomcat-embed-core/11.0.27/tomcat-embed-core-11.0.27.jar:/home/glosas/.m2/repository/org/apache/tomcat/embed/tomcat-embed-websocket/11.0.27/tomcat-embed-websocket-11.0.27.jar:/home/glosas/.m2/repository/org/springframework/boot/spring-boot-tomcat/4.1.2/spring-boot-tomcat-4.1.2.jar:/home/glosas/.m2/repository/org/springframework/boot/spring-boot-starter-data-jpa-test/4.1.2/spring-boot-starter-data-jpa-test-4.1.2.jar:/home/glosas/.m2/repository/org/springframework/boot/spring-boot-starter-jdbc-test/4.1.2/spring-boot-starter-jdbc-test-4.1.2.jar:/home/glosas/.m2/repository/org/springframework/boot/spring-boot-jdbc-test/4.1.2/spring-boot-jdbc-test-4.1.2.jar:/home/glosas/.m2/repository/org/springframework/boot/spring-boot-data-jpa-test/4.1.2/spring-boot-data-jpa-test-4.1.2.jar:/home/glosas/.m2/repository/org/springframework/boot/spring-boot-jpa-test/4.1.2/spring-boot-jpa-test-4.1.2.jar:/home/glosas/.m2/repository/org/springframework/boot/spring-boot-starter-validation-test/4.1.2/spring-boot-starter-validation-test-4.1.2.jar:/home/glosas/.m2/repository/org/springframework/boot/spring-boot-starter-webmvc-test/4.1.2/spring-boot-starter-webmvc-test-4.1.2.jar:/home/glosas/.m2/repository/org/springframework/boot/spring-boot-starter-jackson-test/4.1.2/spring-boot-starter-jackson-test-4.1.2.jar:/home/glosas/.m2/repository/org/springframework/boot/spring-boot-webmvc-test/4.1.2/spring-boot-webmvc-test-4.1.2.jar:/home/glosas/.m2/repository/org/springframework/boot/spring-boot-resttestclient/4.1.2/spring-boot-resttestclient-4.1.2.jar:/home/glosas/.m2/repository/org/springframework/boot/spring-boot-starter-test/4.1.2/spring-boot-starter-test-4.1.2.jar:/home/glosas/.m2/repository/org/springframework/boot/spring-boot-test/4.1.2/spring-boot-test-4.1.2.jar:/home/glosas/.m2/repository/org/springframework/boot/spring-boot-test-autoconfigure/4.1.2/spring-boot-test-autoconfigure-4.1.2.jar:/home/glosas/.m2/repository/com/jayway/jsonpath/json-path/2.10.0/json-path-2.10.0.jar:/home/glosas/.m2/repository/org/slf4j/slf4j-api/2.0.20/slf4j-api-2.0.20.jar:/home/glosas/.m2/repository/jakarta/xml/bind/jakarta.xml.bind-api/4.0.5/jakarta.xml.bind-api-4.0.5.jar:/home/glosas/.m2/repository/jakarta/activation/jakarta.activation-api/2.1.4/jakarta.activation-api-2.1.4.jar:/home/glosas/.m2/repository/net/minidev/json-smart/2.6.0/json-smart-2.6.0.jar:/home/glosas/.m2/repository/net/minidev/accessors-smart/2.6.0/accessors-smart-2.6.0.jar:/home/glosas/.m2/repository/org/ow2/asm/asm/9.7.1/asm-9.7.1.jar:/home/glosas/.m2/repository/org/assertj/assertj-core/3.27.7/assertj-core-3.27.7.jar:/home/glosas/.m2/repository/net/bytebuddy/byte-buddy/1.18.15/byte-buddy-1.18.15.jar:/home/glosas/.m2/repository/org/awaitility/awaitility/4.3.0/awaitility-4.3.0.jar:/home/glosas/.m2/repository/org/hamcrest/hamcrest/3.0/hamcrest-3.0.jar:/home/glosas/.m2/repository/org/junit/jupiter/junit-jupiter/6.0.3/junit-jupiter-6.0.3.jar:/home/glosas/.m2/repository/org/junit/jupiter/junit-jupiter-api/6.0.3/junit-jupiter-api-6.0.3.jar:/home/glosas/.m2/repository/org/opentest4j/opentest4j/1.3.0/opentest4j-1.3.0.jar:/home/glosas/.m2/repository/org/junit/platform/junit-platform-commons/6.0.3/junit-platform-commons-6.0.3.jar:/home/glosas/.m2/repository/org/apiguardian/apiguardian-api/1.1.2/apiguardian-api-1.1.2.jar:/home/glosas/.m2/repository/org/junit/jupiter/junit-jupiter-params/6.0.3/junit-jupiter-params-6.0.3.jar:/home/glosas/.m2/repository/org/junit/jupiter/junit-jupiter-engine/6.0.3/junit-jupiter-engine-6.0.3.jar:/home/glosas/.m2/repository/org/junit/platform/junit-platform-engine/6.0.3/junit-platform-engine-6.0.3.jar:/home/glosas/.m2/repository/org/mockito/mockito-core/5.23.0/mockito-core-5.23.0.jar:/home/glosas/.m2/repository/net/bytebuddy/byte-buddy-agent/1.18.15/byte-buddy-agent-1.18.15.jar:/home/glosas/.m2/repository/org/objenesis/objenesis/3.3/objenesis-3.3.jar:/home/glosas/.m2/repository/org/mockito/mockito-junit-jupiter/5.23.0/mockito-junit-jupiter-5.23.0.jar:/home/glosas/.m2/repository/org/skyscreamer/jsonassert/1.5.3/jsonassert-1.5.3.jar:/home/glosas/.m2/repository/com/vaadin/external/google/android-json/0.0.20131108.vaadin1/android-json-0.0.20131108.vaadin1.jar:/home/glosas/.m2/repository/org/springframework/spring-core/7.0.10/spring-core-7.0.10.jar:/home/glosas/.m2/repository/commons-logging/commons-logging/1.3.6/commons-logging-1.3.6.jar:/home/glosas/.m2/repository/org/jspecify/jspecify/1.0.1/jspecify-1.0.1.jar:/home/glosas/.m2/repository/org/springframework/spring-test/7.0.10/spring-test-7.0.10.jar:/home/glosas/.m2/repository/org/xmlunit/xmlunit-core/2.11.0/xmlunit-core-2.11.0.jar:"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="user.home" value="/home/glosas"/>
+    <property name="user.language" value="en"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.version.date" value="2026-11-17"/>
+    <property name="java.home" value="/usr/lib/jvm/java-17-openjdk-amd64"/>
+    <property name="file.separator" value="/"/>
+    <property name="basedir" value="/home/glosas/Projects/CarpoolingPlatform"/>
+    <property name="java.vm.compressedOopsMode" value="Zero based"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="surefire.real.class.path" value="/home/glosas/Projects/CarpoolingPlatform/target/surefire/surefirebooter-20261126143907598_3.jar"/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="java.runtime.version" value="17.0.21.1+2-1-26.04.1-Ubuntu"/>
+    <property name="user.name" value="glosas"/>
+    <property name="path.separator" value=":"/>
+    <property name="os.version" value="7.0.0-44-generic"/>
+    <property name="java.runtime.name" value="OpenJDK Runtime Environment"/>
+    <property name="file.encoding" value="UTF-8"/>
+    <property name="java.vm.name" value="OpenJDK 64-Bit Server VM"/>
+    <property name="localRepository" value="/home/glosas/.m2/repository"/>
+    <property name="java.vendor.url.bug" value="https://bugs.launchpad.net/ubuntu/+source/openjdk-17"/>
+    <property name="java.io.tmpdir" value="/tmp"/>
+    <property name="java.version" value="17.0.21.1"/>
+    <property name="user.dir" value="/home/glosas/Projects/CarpoolingPlatform"/>
+    <property name="os.arch" value="amd64"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="native.encoding" value="UTF-8"/>
+    <property name="java.library.path" value="/usr/java/packages/lib:/usr/lib/x86_64-linux-gnu/jni:/lib/x86_64-linux-gnu:/usr/lib/x86_64-linux-gnu:/usr/lib/jni:/lib:/usr/lib"/>
+    <property name="java.vm.info" value="mixed mode, sharing"/>
+    <property name="java.vendor" value="Ubuntu"/>
+    <property name="java.vm.version" value="17.0.21.1+2-1-26.04.1-Ubuntu"/>
+    <property name="java.specification.maintenance.version" value="1"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
+    <property name="java.class.version" value="61.0"/>
+  </properties>
+  <testcase name="create_shouldThrowException_whenVehicleDoesNotBelongToDriver" classname="org.carpooling.platform.service.impl.TripServiceTest" time="0.513">
+    <system-out><![CDATA[14:39:11.089 [main] INFO org.carpooling.platform.service.impl.TripServiceImpl -- Creating New Trip
+14:39:11.091 [main] WARN org.carpooling.platform.service.impl.TripServiceImpl -- Vehicle:99 Don't Belong To Driver:1
+]]></system-out>
+  </testcase>
+  <testcase name="search_shouldRejectBlankDepartureCity" classname="org.carpooling.platform.service.impl.TripServiceTest" time="0.008">
+    <system-out><![CDATA[14:39:11.101 [main] INFO org.carpooling.platform.service.impl.TripServiceImpl -- Searching for Trip
+]]></system-out>
+  </testcase>
+  <testcase name="update_shouldThrowException_whenTripHasBookings" classname="org.carpooling.platform.service.impl.TripServiceTest" time="0.014">
+    <system-out><![CDATA[14:39:11.115 [main] INFO org.carpooling.platform.service.impl.TripServiceImpl -- Updating Trip: 10
+14:39:11.117 [main] WARN org.carpooling.platform.service.impl.TripServiceImpl -- Trip With Booking Can't Be Updated
+]]></system-out>
+  </testcase>
+  <testcase name="update_shouldThrowException_whenDriverIsNotOwner" classname="org.carpooling.platform.service.impl.TripServiceTest" time="0.011">
+    <system-out><![CDATA[14:39:11.128 [main] INFO org.carpooling.platform.service.impl.TripServiceImpl -- Updating Trip: 10
+14:39:11.129 [main] WARN org.carpooling.platform.service.impl.TripServiceImpl -- Driver:1 Don't Own this Trip:0
+]]></system-out>
+  </testcase>
+  <testcase name="complete_shouldThrowException_whenTripCannotBeCompleted" classname="org.carpooling.platform.service.impl.TripServiceTest" time="0.009">
+    <system-out><![CDATA[14:39:11.138 [main] INFO org.carpooling.platform.service.impl.TripServiceImpl -- Setting Trip Status To Complete
+14:39:11.140 [main] WARN org.carpooling.platform.service.impl.TripServiceImpl -- Trip is Full or Canceled and it Can not be Completed
+]]></system-out>
+  </testcase>
+  <testcase name="update_shouldThrowException_whenTripIsNotPublished" classname="org.carpooling.platform.service.impl.TripServiceTest" time="0.009">
+    <system-out><![CDATA[14:39:11.149 [main] INFO org.carpooling.platform.service.impl.TripServiceImpl -- Updating Trip: 10
+14:39:11.150 [main] WARN org.carpooling.platform.service.impl.TripServiceImpl -- Trip is Not PUBLISHED to Be Updated
+]]></system-out>
+  </testcase>
+  <testcase name="findByDriverId_shouldReturnDriversTrips" classname="org.carpooling.platform.service.impl.TripServiceTest" time="0.011">
+    <system-out><![CDATA[14:39:11.160 [main] INFO org.carpooling.platform.service.impl.TripServiceImpl -- Getting Trip By It's Driver ID: 1
+]]></system-out>
+  </testcase>
+  <testcase name="complete_shouldThrowException_whenTripDoesNotExist" classname="org.carpooling.platform.service.impl.TripServiceTest" time="0.005">
+    <system-out><![CDATA[14:39:11.168 [main] INFO org.carpooling.platform.service.impl.TripServiceImpl -- Setting Trip Status To Complete
+14:39:11.168 [main] WARN org.carpooling.platform.service.impl.TripServiceImpl -- Trip: 10, Can't Be Found
+]]></system-out>
+  </testcase>
+  <testcase name="findByDriverId_shouldThrowException_whenDriverDoesNotExist" classname="org.carpooling.platform.service.impl.TripServiceTest" time="0.004">
+    <system-out><![CDATA[14:39:11.172 [main] INFO org.carpooling.platform.service.impl.TripServiceImpl -- Getting Trip By It's Driver ID: 1
+]]></system-out>
+  </testcase>
+  <testcase name="cancel_shouldThrowException_whenTripCannotBeCancelled" classname="org.carpooling.platform.service.impl.TripServiceTest" time="0.004">
+    <system-out><![CDATA[14:39:11.176 [main] INFO org.carpooling.platform.service.impl.TripServiceImpl -- Canceling Trip: 10
+14:39:11.177 [main] WARN org.carpooling.platform.service.impl.TripServiceImpl -- Can't Cancel Trip That is Completed
+]]></system-out>
+  </testcase>
+  <testcase name="update_shouldThrowException_whenVehicleDoesNotExist" classname="org.carpooling.platform.service.impl.TripServiceTest" time="0.007">
+    <system-out><![CDATA[14:39:11.184 [main] INFO org.carpooling.platform.service.impl.TripServiceImpl -- Updating Trip: 10
+14:39:11.185 [main] WARN org.carpooling.platform.service.impl.TripServiceImpl -- Vehicle: 2, Can't Be Found
+]]></system-out>
+  </testcase>
+  <testcase name="update_shouldThrowException_whenSeatsExceedVehicleCapacity" classname="org.carpooling.platform.service.impl.TripServiceTest" time="0.007">
+    <system-out><![CDATA[14:39:11.192 [main] INFO org.carpooling.platform.service.impl.TripServiceImpl -- Updating Trip: 10
+14:39:11.193 [main] INFO org.carpooling.platform.service.impl.TripServiceImpl -- Validating Seats
+14:39:11.193 [main] WARN org.carpooling.platform.service.impl.TripServiceImpl -- Seats Are Not > 1 Or More Than Vehicle Capacity
+]]></system-out>
+  </testcase>
+  <testcase name="complete_shouldCompleteTripSuccessfully" classname="org.carpooling.platform.service.impl.TripServiceTest" time="0.007">
+    <system-out><![CDATA[14:39:11.199 [main] INFO org.carpooling.platform.service.impl.TripServiceImpl -- Setting Trip Status To Complete
+]]></system-out>
+  </testcase>
+  <testcase name="search_shouldDefaultOptionalSeatsToOne" classname="org.carpooling.platform.service.impl.TripServiceTest" time="0.008">
+    <system-out><![CDATA[14:39:11.208 [main] INFO org.carpooling.platform.service.impl.TripServiceImpl -- Searching for Trip
+14:39:11.208 [main] INFO org.carpooling.platform.service.impl.TripServiceImpl -- Searching trips from Safi to Casablanca on 2026-11-26
+]]></system-out>
+  </testcase>
+  <testcase name="findAll_shouldReturnEmptyPage_whenNoTripsExist" classname="org.carpooling.platform.service.impl.TripServiceTest" time="0.008">
+    <system-out><![CDATA[14:39:11.218 [main] INFO org.carpooling.platform.service.impl.TripServiceImpl -- Getting All Trips
+]]></system-out>
+  </testcase>
+  <testcase name="create_shouldThrowException_whenSeatsOfferedAreZero" classname="org.carpooling.platform.service.impl.TripServiceTest" time="0.006">
+    <system-out><![CDATA[14:39:11.225 [main] INFO org.carpooling.platform.service.impl.TripServiceImpl -- Creating New Trip
+14:39:11.226 [main] INFO org.carpooling.platform.service.impl.TripServiceImpl -- Validating Seats
+14:39:11.226 [main] WARN org.carpooling.platform.service.impl.TripServiceImpl -- Seats Are Not > 1 Or More Than Vehicle Capacity
+]]></system-out>
+  </testcase>
+  <testcase name="cancel_shouldThrowException_whenDriverIsNotOwner" classname="org.carpooling.platform.service.impl.TripServiceTest" time="0.005">
+    <system-out><![CDATA[14:39:11.230 [main] INFO org.carpooling.platform.service.impl.TripServiceImpl -- Canceling Trip: 10
+14:39:11.231 [main] WARN org.carpooling.platform.service.impl.TripServiceImpl -- Driver: 1, Don't Own this Trip: 0
+]]></system-out>
+  </testcase>
+  <testcase name="update_shouldUpdateTripSuccessfully" classname="org.carpooling.platform.service.impl.TripServiceTest" time="0.007">
+    <system-out><![CDATA[14:39:11.237 [main] INFO org.carpooling.platform.service.impl.TripServiceImpl -- Updating Trip: 10
+14:39:11.237 [main] INFO org.carpooling.platform.service.impl.TripServiceImpl -- Validating Seats
+]]></system-out>
+  </testcase>
+  <testcase name="create_shouldThrowException_whenVehicleDoesNotExist" classname="org.carpooling.platform.service.impl.TripServiceTest" time="0.004">
+    <system-out><![CDATA[14:39:11.243 [main] INFO org.carpooling.platform.service.impl.TripServiceImpl -- Creating New Trip
+14:39:11.243 [main] WARN org.carpooling.platform.service.impl.TripServiceImpl -- Vehicle ID: 2, Can't Be Found
+]]></system-out>
+  </testcase>
+  <testcase name="findById_shouldReturnTripSuccessfully" classname="org.carpooling.platform.service.impl.TripServiceTest" time="0.003">
+    <system-out><![CDATA[14:39:11.247 [main] INFO org.carpooling.platform.service.impl.TripServiceImpl -- Getting Trip By ID: 10
+]]></system-out>
+  </testcase>
+  <testcase name="create_shouldThrowException_whenDriverDoesNotExist" classname="org.carpooling.platform.service.impl.TripServiceTest" time="0.006">
+    <system-out><![CDATA[14:39:11.254 [main] INFO org.carpooling.platform.service.impl.TripServiceImpl -- Creating New Trip
+14:39:11.254 [main] WARN org.carpooling.platform.service.impl.TripServiceImpl -- Driver ID: 1, Can't Be Found
+]]></system-out>
+  </testcase>
+  <testcase name="complete_shouldThrowException_whenDepartureHasNotPassed" classname="org.carpooling.platform.service.impl.TripServiceTest" time="0.005">
+    <system-out><![CDATA[14:39:11.259 [main] INFO org.carpooling.platform.service.impl.TripServiceImpl -- Setting Trip Status To Complete
+14:39:11.260 [main] WARN org.carpooling.platform.service.impl.TripServiceImpl -- Trip: 0, Can't Be Completed beFore Departure
+]]></system-out>
+  </testcase>
+  <testcase name="update_shouldThrowException_whenTripDoesNotExist" classname="org.carpooling.platform.service.impl.TripServiceTest" time="0.005">
+    <system-out><![CDATA[14:39:11.265 [main] INFO org.carpooling.platform.service.impl.TripServiceImpl -- Updating Trip: 10
+14:39:11.265 [main] WARN org.carpooling.platform.service.impl.TripServiceImpl -- Trip:10 is Not Found 
+]]></system-out>
+  </testcase>
+  <testcase name="cancel_shouldCancelTrip_whenThereAreNoBookings" classname="org.carpooling.platform.service.impl.TripServiceTest" time="0.009">
+    <system-out><![CDATA[14:39:11.272 [main] INFO org.carpooling.platform.service.impl.TripServiceImpl -- Canceling Trip: 10
+]]></system-out>
+  </testcase>
+  <testcase name="create_shouldThrowException_whenSeatsOfferedExceedCapacity" classname="org.carpooling.platform.service.impl.TripServiceTest" time="0.008">
+    <system-out><![CDATA[14:39:11.283 [main] INFO org.carpooling.platform.service.impl.TripServiceImpl -- Creating New Trip
+14:39:11.284 [main] INFO org.carpooling.platform.service.impl.TripServiceImpl -- Validating Seats
+14:39:11.284 [main] WARN org.carpooling.platform.service.impl.TripServiceImpl -- Seats Are Not > 1 Or More Than Vehicle Capacity
+]]></system-out>
+  </testcase>
+  <testcase name="update_shouldThrowException_whenVehicleBelongsToAnotherDriver" classname="org.carpooling.platform.service.impl.TripServiceTest" time="0.007">
+    <system-out><![CDATA[14:39:11.292 [main] INFO org.carpooling.platform.service.impl.TripServiceImpl -- Updating Trip: 10
+14:39:11.293 [main] WARN org.carpooling.platform.service.impl.TripServiceImpl -- Driver:1 Don't Own this Vehicle:0
+]]></system-out>
+  </testcase>
+  <testcase name="cancel_shouldCancelTripAndConfirmedBookings" classname="org.carpooling.platform.service.impl.TripServiceTest" time="0.044">
+    <system-out><![CDATA[14:39:11.337 [main] INFO org.carpooling.platform.service.impl.TripServiceImpl -- Canceling Trip: 10
+]]></system-out>
+  </testcase>
+  <testcase name="create_shouldCreateTripSuccessfully" classname="org.carpooling.platform.service.impl.TripServiceTest" time="0.013">
+    <system-out><![CDATA[14:39:11.348 [main] INFO org.carpooling.platform.service.impl.TripServiceImpl -- Creating New Trip
+14:39:11.349 [main] INFO org.carpooling.platform.service.impl.TripServiceImpl -- Validating Seats
+]]></system-out>
+  </testcase>
+  <testcase name="complete_shouldThrowException_whenDriverIsNotOwner" classname="org.carpooling.platform.service.impl.TripServiceTest" time="0.007">
+    <system-out><![CDATA[14:39:11.362 [main] INFO org.carpooling.platform.service.impl.TripServiceImpl -- Setting Trip Status To Complete
+14:39:11.363 [main] WARN org.carpooling.platform.service.impl.TripServiceImpl -- Driver: 1 don't own this Trip: 0
+]]></system-out>
+  </testcase>
+  <testcase name="getRemainingSeats_shouldReturnCorrectNumberOfSeats" classname="org.carpooling.platform.service.impl.TripServiceTest" time="0.008">
+    <system-out><![CDATA[14:39:11.371 [main] INFO org.carpooling.platform.service.impl.TripServiceImpl -- Getting Remaining Seats
+]]></system-out>
+  </testcase>
+  <testcase name="getRemainingSeats_shouldThrowException_whenTripDoesNotExist" classname="org.carpooling.platform.service.impl.TripServiceTest" time="0.007">
+    <system-out><![CDATA[14:39:11.380 [main] INFO org.carpooling.platform.service.impl.TripServiceImpl -- Getting Remaining Seats
+14:39:11.381 [main] WARN org.carpooling.platform.service.impl.TripServiceImpl -- Trip: 10, Can't Be Found
+]]></system-out>
+  </testcase>
+  <testcase name="create_shouldValidateStoppingPoints" classname="org.carpooling.platform.service.impl.TripServiceTest" time="0.01">
+    <system-out><![CDATA[14:39:11.388 [main] INFO org.carpooling.platform.service.impl.TripServiceImpl -- Creating New Trip
+14:39:11.389 [main] INFO org.carpooling.platform.service.impl.TripServiceImpl -- Validating Seats
+]]></system-out>
+  </testcase>
+  <testcase name="findById_shouldThrowException_whenTripDoesNotExist" classname="org.carpooling.platform.service.impl.TripServiceTest" time="0.008">
+    <system-out><![CDATA[14:39:11.400 [main] INFO org.carpooling.platform.service.impl.TripServiceImpl -- Getting Trip By ID: 10
+14:39:11.400 [main] WARN org.carpooling.platform.service.impl.TripServiceImpl -- Trip: 10, Can't Be Found
+]]></system-out>
+  </testcase>
+  <testcase name="cancel_shouldThrowException_whenTripDoesNotExist" classname="org.carpooling.platform.service.impl.TripServiceTest" time="0.006">
+    <system-out><![CDATA[14:39:11.408 [main] INFO org.carpooling.platform.service.impl.TripServiceImpl -- Canceling Trip: 10
+14:39:11.409 [main] WARN org.carpooling.platform.service.impl.TripServiceImpl -- Trip: 10, Can't Be Found
+]]></system-out>
+  </testcase>
+  <testcase name="findAll_shouldReturnTripsSuccessfully" classname="org.carpooling.platform.service.impl.TripServiceTest" time="0.005">
+    <system-out><![CDATA[14:39:11.413 [main] INFO org.carpooling.platform.service.impl.TripServiceImpl -- Getting All Trips
+]]></system-out>
+  </testcase>
+  <testcase name="getRemainingSeats_shouldReturnAllSeats_whenNoSeatsAreBooked" classname="org.carpooling.platform.service.impl.TripServiceTest" time="0.004">
+    <system-out><![CDATA[14:39:11.419 [main] INFO org.carpooling.platform.service.impl.TripServiceImpl -- Getting Remaining Seats
+]]></system-out>
+  </testcase>
+</testsuite>
