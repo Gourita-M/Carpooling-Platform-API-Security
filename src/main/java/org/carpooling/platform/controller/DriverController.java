@@ -41,14 +41,6 @@ public class DriverController {
     }
 
     //PostMan Done
-    @GetMapping("/search")
-    public ResponseEntity<Page<DriverResponseDTO>> search(
-            @RequestParam String keyword,
-            Pageable pageable) {
-        return ResponseEntity.ok(driverService.search(keyword, pageable));
-    }
-
-    //PostMan Done
     @PutMapping("/{id}")
     public ResponseEntity<DriverResponseDTO> update(
             @PathVariable Long id,
