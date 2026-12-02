@@ -53,15 +53,6 @@ public class PassengerServiceImpl implements PassengerService {
         return passengers.map(mapper::toResponseDTO);
     }
 
-    //done
-    @Override
-    @Transactional(readOnly = true)
-    public Page<PassengerResponseDTO> search(String email, Pageable pageable){
-    log.info("Searching for Passenger With Email: {}", email);
-        Page<Passenger> passengers = repository.findByEmailContainingIgnoreCase(email, pageable);
-        return passengers.map(mapper::toResponseDTO);
-    }
-
     //done on PostMan
     @Override
     public PassengerResponseDTO update(Long id, PassengerRequestDTO request){
