@@ -1,9 +1,10 @@
 package org.carpooling.platform.controller;
 
+import jakarta.validation.Valid;
 import lombok.RequiredArgsConstructor;
-import org.carpooling.platform.dto.request.UserRequestDTO;
-import org.carpooling.platform.entity.User;
-import org.carpooling.platform.service.AuthService;
+import org.carpooling.platform.dto.request.RegisterRequestDTO;
+import org.carpooling.platform.dto.response.UserResponseDTO;
+import org.carpooling.platform.service.impl.AuthService;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.PostMapping;
@@ -15,11 +16,12 @@ import org.springframework.web.bind.annotation.RestController;
 @RequiredArgsConstructor
 @RequestMapping("/api/auth")
 public class AuthController {
+
     private final AuthService authService;
 
     @PostMapping("/register")
-    public ResponseEntity<UserRequestDTO> create(
-            @RequestBody UserRequestDTO request
+    public ResponseEntity<UserResponseDTO> create(
+            @Valid @RequestBody RegisterRequestDTO request
     ){
         return ResponseEntity.status(HttpStatus.CREATED)
                 .body(authService.register(request));

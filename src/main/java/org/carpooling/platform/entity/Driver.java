@@ -14,7 +14,6 @@ import java.util.List;
 @Getter
 @Setter
 @NoArgsConstructor
-@RequiredArgsConstructor
 public class Driver{
 
     @Id
@@ -23,6 +22,10 @@ public class Driver{
 
     @Column(nullable = false, unique = true)
     private String licenseNumber;
+
+    public Driver(String licenseNumber){
+        this.licenseNumber = licenseNumber;
+    }
 
     @OneToOne(fetch = FetchType.LAZY)
     @JoinColumn(name = "user_id", nullable = false, unique = true)

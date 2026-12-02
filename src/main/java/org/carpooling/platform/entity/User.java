@@ -8,7 +8,6 @@ import lombok.Setter;
 import org.carpooling.platform.enums.UserRole;
 
 @NoArgsConstructor
-@RequiredArgsConstructor
 @Getter
 @Setter
 @Entity
