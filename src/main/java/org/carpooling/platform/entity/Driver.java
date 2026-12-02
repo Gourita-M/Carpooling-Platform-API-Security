@@ -3,6 +3,7 @@ package org.carpooling.platform.entity;
 import jakarta.persistence.*;
 import lombok.Getter;
 import lombok.NoArgsConstructor;
+import lombok.RequiredArgsConstructor;
 import lombok.Setter;
 
 import java.util.ArrayList;
@@ -13,26 +14,19 @@ import java.util.List;
 @Getter
 @Setter
 @NoArgsConstructor
-public class Driver {
+@RequiredArgsConstructor
+public class Driver{
 
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;
 
-    @Column(nullable = false)
-    private String lastName;
-
-    @Column(nullable = false)
-    private String firstName;
-
-    @Column(nullable = false, unique = true)
-    private String email;
-
-    @Column(nullable = false)
-    private String phone;
-
     @Column(nullable = false, unique = true)
     private String licenseNumber;
+
+    @OneToOne(fetch = FetchType.LAZY)
+    @JoinColumn(name = "user_id", nullable = false, unique = true)
+    private User user;
 
     @OneToMany(mappedBy = "driver")
     private List<Vehicle> vehicles = new ArrayList<>();
