@@ -9,9 +9,9 @@ import org.springframework.stereotype.Repository;
 @Repository
 public interface DriverRepository extends JpaRepository<Driver, Long> {
 
-    Page<Driver> findByFirstNameContainingIgnoreCaseOrEmailContainingIgnoreCase(
-            String firstName,
-            String email,
-            Pageable pageable
-    );
+//    Page<Driver> findByFirstNameContainingIgnoreCaseOrEmailContainingIgnoreCase(
+//            String firstName,
+//            String email,
+//            Pageable pageable
+//    );
 }
