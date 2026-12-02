@@ -8,8 +8,8 @@ import org.springframework.stereotype.Component;
 
 @Generated(
     value = "org.mapstruct.ap.MappingProcessor",
-    date = "2026-11-26T14:39:05+0000",
-    comments = "version: 1.6.3, compiler: javac, environment: Java 17.0.21.1 (Ubuntu)"
+    date = "2026-12-02T11:57:45+0100",
+    comments = "version: 1.6.3, compiler: Eclipse JDT (IDE) 3.46.200.v20261008-1115, environment: Java 25.0.4.1 (Eclipse Adoptium)"
 )
 @Component
 public class PassengerMapperImpl implements PassengerMapper {
@@ -22,11 +22,6 @@ public class PassengerMapperImpl implements PassengerMapper {
 
         Passenger passenger = new Passenger();
 
-        passenger.setLastName( request.lastName() );
-        passenger.setFirstName( request.firstName() );
-        passenger.setEmail( request.email() );
-        passenger.setPhone( request.phone() );
-
         return passenger;
     }
 
@@ -37,16 +32,13 @@ public class PassengerMapperImpl implements PassengerMapper {
         }
 
         Long id = null;
+
+        id = passenger.getId();
+
         String lastName = null;
         String firstName = null;
         String email = null;
         String phone = null;
-
-        id = passenger.getId();
-        lastName = passenger.getLastName();
-        firstName = passenger.getFirstName();
-        email = passenger.getEmail();
-        phone = passenger.getPhone();
 
         PassengerResponseDTO passengerResponseDTO = new PassengerResponseDTO( id, lastName, firstName, email, phone );
 

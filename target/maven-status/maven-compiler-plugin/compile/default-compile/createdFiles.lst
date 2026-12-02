@@ -7,6 +7,8 @@ org/carpooling/platform/mapper/StoppingPointMapperImpl.class
 org/carpooling/platform/controller/DriverController.class
 org/carpooling/platform/dto/response/DriverResponseDTO.class
 org/carpooling/platform/dto/response/PassengerResponseDTO.class
+org/carpooling/platform/service/AuthService.class
+org/carpooling/platform/repository/UserRepository.class
 org/carpooling/platform/controller/BookingController.class
 org/carpooling/platform/ServletInitializer.class
 org/carpooling/platform/mapper/PassengerMapper.class
@@ -16,9 +18,12 @@ org/carpooling/platform/mapper/BookingMapperImpl.class
 org/carpooling/platform/mapper/BookingMapper.class
 org/carpooling/platform/entity/Booking.class
 org/carpooling/platform/service/BookingService.class
+org/carpooling/platform/exception/GlobalExceptionHandler.class
 org/carpooling/platform/dto/request/BookingRequestDTO.class
+org/carpooling/platform/dto/request/UserRequestDTO.class
 org/carpooling/platform/repository/VehicleRepository.class
 org/carpooling/platform/mapper/VehicleMapperImpl.class
+org/carpooling/platform/SecurityConfig.class
 org/carpooling/platform/service/impl/VehicleServiceImpl.class
 org/carpooling/platform/repository/TripRepository.class
 org/carpooling/platform/service/impl/BookingServiceImpl.class
@@ -32,6 +37,7 @@ org/carpooling/platform/service/impl/StoppingPointServiceImpl.class
 org/carpooling/platform/mapper/DriverMapperImpl.class
 org/carpooling/platform/service/DriverService.class
 org/carpooling/platform/entity/StoppingPoint.class
+org/carpooling/platform/controller/AuthController.class
 org/carpooling/platform/entity/Trip.class
 org/carpooling/platform/dto/TripSearchResultDTO.class
 org/carpooling/platform/controller/VehicleController.class
@@ -47,11 +53,14 @@ org/carpooling/platform/exception/ResourceNotFoundException.class
 org/carpooling/platform/service/VehicleService.class
 org/carpooling/platform/CarpoolingPlatformApplication.class
 org/carpooling/platform/entity/Passenger.class
+org/carpooling/platform/enums/UserRole.class
+org/carpooling/platform/entity/User.class
 org/carpooling/platform/dto/response/StoppingPointResponseDTO.class
 org/carpooling/platform/mapper/TripMapper.class
 org/carpooling/platform/controller/TripController.class
 org/carpooling/platform/mapper/DriverMapper.class
 org/carpooling/platform/mapper/PassengerMapperImpl.class
+org/carpooling/platform/service/impl/AuthServiceImpl.class
 org/carpooling/platform/mapper/TripMapperImpl.class
 org/carpooling/platform/entity/Driver.class
 org/carpooling/platform/mapper/StoppingPointMapper.class

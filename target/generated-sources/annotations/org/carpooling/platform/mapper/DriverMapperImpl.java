@@ -8,8 +8,8 @@ import org.springframework.stereotype.Component;
 
 @Generated(
     value = "org.mapstruct.ap.MappingProcessor",
-    date = "2026-11-26T14:39:05+0000",
-    comments = "version: 1.6.3, compiler: javac, environment: Java 17.0.21.1 (Ubuntu)"
+    date = "2026-12-02T11:57:45+0100",
+    comments = "version: 1.6.3, compiler: Eclipse JDT (IDE) 3.46.200.v20261008-1115, environment: Java 25.0.4.1 (Eclipse Adoptium)"
 )
 @Component
 public class DriverMapperImpl implements DriverMapper {
@@ -22,10 +22,6 @@ public class DriverMapperImpl implements DriverMapper {
 
         Driver driver = new Driver();
 
-        driver.setLastName( request.lastName() );
-        driver.setFirstName( request.firstName() );
-        driver.setEmail( request.email() );
-        driver.setPhone( request.phone() );
         driver.setLicenseNumber( request.licenseNumber() );
 
         return driver;
@@ -38,18 +34,15 @@ public class DriverMapperImpl implements DriverMapper {
         }
 
         Long id = null;
+        String licenseNumber = null;
+
+        id = driver.getId();
+        licenseNumber = driver.getLicenseNumber();
+
         String lastName = null;
         String firstName = null;
         String email = null;
         String phone = null;
-        String licenseNumber = null;
-
-        id = driver.getId();
-        lastName = driver.getLastName();
-        firstName = driver.getFirstName();
-        email = driver.getEmail();
-        phone = driver.getPhone();
-        licenseNumber = driver.getLicenseNumber();
 
         DriverResponseDTO driverResponseDTO = new DriverResponseDTO( id, lastName, firstName, email, phone, licenseNumber );
 
