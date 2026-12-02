@@ -41,13 +41,6 @@ public class PassengerController {
         return ResponseEntity.ok(passengerService.findAll(pageable));
     }
     //PostMan Done
-    @GetMapping("/search")
-    public ResponseEntity<Page<PassengerResponseDTO>> search(
-            @RequestParam String email,
-            Pageable pageable) {
-        return ResponseEntity.ok(passengerService.search(email, pageable));
-    }
-    //PostMan Done
     @PutMapping("/{id}")
     public ResponseEntity<PassengerResponseDTO> update(
             @PathVariable Long id,
