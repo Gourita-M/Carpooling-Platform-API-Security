@@ -51,17 +51,6 @@ public class DriverServiceImpl implements DriverService {
 
     //done on Postman
     @Override
-    @Transactional(readOnly = true)
-    public Page<DriverResponseDTO> search(String keyword, Pageable pageable){
-    log.info("Searching For Driver With KeyWord: {}", keyword);
-        Page<Driver> drivers =
-                repository.findByFirstNameContainingIgnoreCaseOrEmailContainingIgnoreCase(keyword, keyword, pageable
-                );
-        return drivers.map(mapper::toResponseDTO);
-    }
-
-    //done on Postman
-    @Override
     public DriverResponseDTO update(Long id, DriverRequestDTO request){
     log.info("Updating Info of Driver ID: {}", id);
         Driver driver = repository.findById(id).orElseThrow(() -> {
