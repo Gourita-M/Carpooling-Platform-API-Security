@@ -9,7 +9,6 @@ public interface DriverService {
     DriverResponseDTO create(DriverRequestDTO dto);
     DriverResponseDTO findById(Long id);
     Page<DriverResponseDTO> findAll(Pageable pageable);
-    Page<DriverResponseDTO> search(String keyword, Pageable pageable);
     DriverResponseDTO update(Long id, DriverRequestDTO request);
     void delete(Long id);
 }
