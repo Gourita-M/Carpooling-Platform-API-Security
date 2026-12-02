@@ -10,7 +10,6 @@ public interface PassengerService {
     PassengerResponseDTO create(PassengerRequestDTO dto);
     PassengerResponseDTO findById(Long id);
     Page<PassengerResponseDTO> findAll(Pageable pageable);
-    Page<PassengerResponseDTO> search(String keyword, Pageable pageable);
     PassengerResponseDTO update(Long id, PassengerRequestDTO request);
     void delete(Long id);
 }
