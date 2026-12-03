@@ -51,14 +51,14 @@ public class SecurityConfig {
 
                         .requestMatchers(
                                 "/api/passengers/**",
-                                "/api/trips/**",
                                 "/api/bookings/**")
                         .hasRole("PASSENGER")
 
                         .requestMatchers(
                                 "/api/drivers/**",
+                                "/api/trips/**",
                                 "/api/vehicles/**")
-                        .hasAnyRole("DRIVER")
+                        .hasRole("DRIVER")
 
                         .anyRequest().authenticated()
                 )
